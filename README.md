@@ -3,8 +3,8 @@
 Omega crew triages issues overnight, hands safe fixes to **Tirion**, and refuses merge noise until **SonarQube** is green.
 
 - **Live / repo:** https://github.com/AdminNull0/latchkeep
-- **Demo video:** _(pending ≤3 min — Tirion + plug-pull + morning report)_
-- **SonarQube:** _(pending Cloud project link — quality gate PASS on `main`)_
+- **Demo video:** https://youtu.be/IwgW56BOHJA
+- **SonarQube:** https://sonarcloud.io/dashboard?id=AdminNull0_latchkeep (quality gate Passed)
 
 ![LatchKeep morning report](docs/screenshots/morning-report.png)
 

@@ -6,7 +6,7 @@ import { logLine } from "./log.mjs";
  * Bridge to Tirion headless mode (`tirion --prompt "..."`).
  * Returns { ok, skipped?, stdout, stderr }. Never invents a successful Tirion run.
  */
-export function runTirionPrompt(prompt, { cwd, timeoutMs = 120_000 } = {}) {
+export function runTirionPrompt(prompt, { cwd, timeoutMs = 300_000 } = {}) {
   const bin = process.env.TIRION_BIN || "tirion";
   const which = spawnSync(process.platform === "win32" ? "where" : "which", [bin], {
     encoding: "utf8",
