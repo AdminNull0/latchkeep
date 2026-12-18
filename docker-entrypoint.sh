@@ -16,4 +16,10 @@ if [[ -f /app/tirion-settings.toml && ! -f /app/tirion-settings.toml.baked ]]; t
   : # file already present as shared settings when cwd=/app
 fi
 
+# Start localhost-only Tirion -> Null AI Gateway adapter inside the container
+if [[ -f /app/src/tirion-gateway-bridge.mjs ]]; then
+  node /app/src/tirion-gateway-bridge.mjs &
+  sleep 0.5
+fi
+
 exec "$@"

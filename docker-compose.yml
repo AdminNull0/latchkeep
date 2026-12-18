@@ -1,17 +1,23 @@
+# LatchKeep unattended night shift on OCI A1 null-host (no host ports; not public).
+# Deploy: python scripts/host_deploy.py night-shift submissions/night-shift/app --compose docker-compose.yml --env GATEWAY_TOKEN=null_gateway_token
 services:
-  latchkeep:
+  night:
     build: .
-    working_dir: /app
+    image: latchkeep-tirion:night
+    container_name: latchkeep-night6
+    restart: "no"
+    mem_limit: 768m
+    environment:
+      NULL_AI_GATEWAY: https://null-ai-gateway.admin-null0.workers.dev
+      TIRION_BIN: tirion
+      GATEWAY_TOKEN: ${GATEWAY_TOKEN}
+    command: ["npm", "run", "night:long"]
     volumes:
       - ./runs:/app/runs
       - ./checkpoints:/app/checkpoints
       - ./reports:/app/reports
-      - ./sample-app:/app/sample-app
-      - ./fixtures:/app/fixtures
-    environment:
-      - NULL_AI_GATEWAY=${NULL_AI_GATEWAY:-https://null-ai-gateway.admin-null0.workers.dev}
-      - GATEWAY_TOKEN=${GATEWAY_TOKEN:-}
-      - TIRION_BIN=${TIRION_BIN:-tirion}
-      - LATCHKEEP_MODEL=${LATCHKEEP_MODEL:-null-gateway}
-      - LATCHKEEP_MODEL_NAME=${LATCHKEEP_MODEL_NAME:-gemini-2.5-flash}
-    # No host ports — local/OCI run only (no-local-hosting)
+    logging:
+      driver: json-file
+      options:
+        max-size: "20m"
+        max-file: "3"

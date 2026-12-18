@@ -3,14 +3,14 @@
 # Auth: GATEWAY_TOKEN env → Null AI Gateway.
 
 [provider_profiles.openai_compatible]
-base_url = "https://null-ai-gateway.admin-null0.workers.dev/v1"
+base_url = "http://127.0.0.1:4141/v1"
 
 [provider_profiles.openai_compatible.authentication]
 primary = { source = "environment", name = "GATEWAY_TOKEN" }
 
 [model_profiles.null-build]
 provider_profile = "openai_compatible"
-base_model = "gemini-2.5-flash"
+base_model = "gemini:gemini-flash-lite-latest"
 
 [roles]
 build = "null-build"
