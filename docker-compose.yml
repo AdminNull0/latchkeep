@@ -1,0 +1,17 @@
+services:
+  latchkeep:
+    build: .
+    working_dir: /app
+    volumes:
+      - ./runs:/app/runs
+      - ./checkpoints:/app/checkpoints
+      - ./reports:/app/reports
+      - ./sample-app:/app/sample-app
+      - ./fixtures:/app/fixtures
+    environment:
+      - NULL_AI_GATEWAY=${NULL_AI_GATEWAY:-https://null-ai-gateway.admin-null0.workers.dev}
+      - GATEWAY_TOKEN=${GATEWAY_TOKEN:-}
+      - TIRION_BIN=${TIRION_BIN:-tirion}
+      - LATCHKEEP_MODEL=${LATCHKEEP_MODEL:-null-gateway}
+      - LATCHKEEP_MODEL_NAME=${LATCHKEEP_MODEL_NAME:-gemini-2.5-flash}
+    # No host ports — local/OCI run only (no-local-hosting)

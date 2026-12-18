@@ -1,0 +1,43 @@
+[
+  {
+    "id": 101,
+    "title": "README typo: LatchKeep spelled Latchkeep",
+    "body": "In sample-app/README.md the product name is misspelled once.",
+    "labels": [],
+    "safe_auto_fix": true,
+    "kind": "docs"
+  },
+  {
+    "id": 102,
+    "title": "Duplicate of #101",
+    "body": "Same README typo reported again.",
+    "labels": [],
+    "safe_auto_fix": true,
+    "kind": "duplicate_of",
+    "duplicate_of": 101
+  },
+  {
+    "id": 103,
+    "title": "Add healthcheck endpoint returning {ok:true}",
+    "body": "sample-app should expose GET /health for morning probes.",
+    "labels": [],
+    "safe_auto_fix": true,
+    "kind": "feature_small"
+  },
+  {
+    "id": 104,
+    "title": "Auth redesign with OAuth + multi-tenant RBAC",
+    "body": "Large design change; needs human architecture review.",
+    "labels": [],
+    "safe_auto_fix": false,
+    "kind": "needs_human"
+  },
+  {
+    "id": 105,
+    "title": "Flaky assertion in build-check when Date.now mocked",
+    "body": "build-check.mjs should not depend on wall clock.",
+    "labels": [],
+    "safe_auto_fix": true,
+    "kind": "test"
+  }
+]

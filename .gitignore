@@ -1,0 +1,10 @@
+node_modules/
+.env
+checkpoints/latest.json
+checkpoints/latest.json.tmp
+checkpoints/history.jsonl
+runs/*.log
+reports/morning-*.md
+reports/_draft.json
+*.log
+.DS_Store

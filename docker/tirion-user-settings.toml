@@ -1,0 +1,19 @@
+# Baked into /root/.tirion/config/user-settings.toml
+# openai_compatible → Chat Completions (/v1/chat/completions), not Responses API.
+# Auth: GATEWAY_TOKEN env → Null AI Gateway.
+
+[provider_profiles.openai_compatible]
+base_url = "https://null-ai-gateway.admin-null0.workers.dev/v1"
+
+[provider_profiles.openai_compatible.authentication]
+primary = { source = "environment", name = "GATEWAY_TOKEN" }
+
+[model_profiles.null-build]
+provider_profile = "openai_compatible"
+base_model = "gemini-2.5-flash"
+
+[roles]
+build = "null-build"
+plan = "null-build"
+ask = "null-build"
+utility = "null-build"

@@ -1,0 +1,22 @@
+{
+  "name": "latchkeep",
+  "version": "0.1.0",
+  "private": true,
+  "description": "LatchKeep — Sonar-gated overnight issue triage crew (Omega + Tirion) for Night Shift",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "night": "node src/index.mjs",
+    "night:long": "node src/night-long.mjs --hours 6 --interval-min 20",
+    "plug-pull": "node src/plug-pull.mjs",
+    "sample:build": "node sample-app/build-check.mjs"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "^1.0.1",
+    "@future-agi/omega-memory": "^1.0.1",
+    "@future-agi/omega-sdk": "^1.0.1"
+  },
+  "license": "Apache-2.0"
+}
