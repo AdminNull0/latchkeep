@@ -51,7 +51,8 @@ async function killMidRun() {
   const before = loadCheckpoint();
   logLine(`plug-pull: killing child; last checkpoint stepId=${before?.stepId}`);
   if (process.platform === "win32") {
-    spawn("taskkill", ["/PID", String(child.pid), "/T", "/F"], { stdio: "ignore", shell: true });
+    const taskkill = join(process.env.SystemRoot || "C:\\Windows", "System32", "taskkill.exe");
+    spawn(taskkill, ["/PID", String(child.pid), "/T", "/F"], { stdio: "ignore" });
   } else {
     child.kill("SIGKILL");
   }
