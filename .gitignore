@@ -4,7 +4,8 @@ checkpoints/latest.json
 checkpoints/latest.json.tmp
 checkpoints/history.jsonl
 runs/*.log
-reports/morning-*.md
+!runs/night-shift.log
 reports/_draft.json
 *.log
+!runs/night-shift.log
 .DS_Store

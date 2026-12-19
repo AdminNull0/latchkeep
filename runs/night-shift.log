@@ -1,0 +1,632 @@
+2026-12-18T20:57:10.190Z night-long: start hours=6 intervalMin=20 end=2026-12-19T02:57:10.189Z log=/app/runs/night-shift.log
+2026-12-18T20:57:10.191Z night-long: cycle 1 begin
+2026-12-18T20:57:10.192Z crew: fresh run
+2026-12-18T20:57:10.192Z crew: start step boot
+2026-12-18T20:57:10.193Z crew: boot LatchKeep night shift
+2026-12-18T20:57:10.193Z crew: checkpointed after boot
+2026-12-18T20:57:10.194Z crew: start step triage_all
+2026-12-18T20:57:10.194Z triage: #101 labels=documentation,safe-autofix safe=true
+2026-12-18T20:57:10.194Z triage: #102 labels=duplicate,safe-autofix safe=true
+2026-12-18T20:57:10.195Z triage: #103 labels=enhancement,safe-autofix safe=true
+2026-12-18T20:57:10.195Z triage: #104 labels=needs-human safe=false
+2026-12-18T20:57:10.195Z triage: #105 labels=tests,safe-autofix safe=true
+2026-12-18T20:57:10.196Z crew: checkpointed after triage_all
+2026-12-18T20:57:10.196Z crew: start step dispatch_fixes
+2026-12-18T20:57:10.199Z tirion: running --prompt (142 chars)
+2026-12-18T20:57:12.620Z tirion: exit=0 ok=true
+2026-12-18T20:57:12.621Z dispatch: fixed #101 action=docs_typo_fixed tirion=true
+2026-12-18T20:57:12.622Z dispatch: skip #102 duplicate of #101
+2026-12-18T20:57:12.625Z tirion: running --prompt (146 chars)
+2026-12-18T20:57:15.518Z tirion: exit=0 ok=true
+2026-12-18T20:57:15.518Z dispatch: fixed #103 action=health_endpoint_added tirion=true
+2026-12-18T20:57:15.520Z dispatch: defer #104 (needs human)
+2026-12-18T20:57:15.523Z tirion: running --prompt (153 chars)
+2026-12-18T20:57:24.246Z tirion: exit=0 ok=true
+2026-12-18T20:57:24.247Z dispatch: fixed #105 action=flaky_clock_removed tirion=true
+2026-12-18T20:57:24.249Z crew: checkpointed after dispatch_fixes
+2026-12-18T20:57:24.249Z crew: start step omega_morning_draft
+2026-12-18T20:57:26.475Z omega: morning reporter failed (Agent contract blocked:
+$.model: No provider is registered for model 'null-gateway'. Register a provider matching the agent's model id: providers: [model] for createOmega/runAgent, or registry.register(model) on a ProviderRegistry for createAgentContract/OmegaRuntime. runAgent's providerFromModel is consulted only for vendor:model ids when no providers are given.); using deterministic draft
+2026-12-18T20:57:26.477Z crew: checkpointed after omega_morning_draft
+2026-12-18T20:57:26.477Z crew: start step write_morning_report
+2026-12-18T20:57:26.478Z morning: wrote /app/reports/morning-2026-12-18.md
+2026-12-18T20:57:26.479Z crew: checkpointed after write_morning_report
+2026-12-18T20:57:26.479Z crew: night shift complete
+2026-12-18T20:57:26.479Z night-long: cycle 1 done fixed=3 deferred=1
+2026-12-18T20:57:26.479Z night-long: sleeping 1200s until next cycle
+2026-12-18T21:17:26.546Z night-long: cycle 2 begin
+2026-12-18T21:17:26.547Z crew: fresh run
+2026-12-18T21:17:26.547Z crew: start step boot
+2026-12-18T21:17:26.547Z crew: boot LatchKeep night shift
+2026-12-18T21:17:26.548Z crew: checkpointed after boot
+2026-12-18T21:17:26.548Z crew: start step triage_all
+2026-12-18T21:17:26.548Z triage: #101 labels=documentation,safe-autofix safe=true
+2026-12-18T21:17:26.548Z triage: #102 labels=duplicate,safe-autofix safe=true
+2026-12-18T21:17:26.548Z triage: #103 labels=enhancement,safe-autofix safe=true
+2026-12-18T21:17:26.548Z triage: #104 labels=needs-human safe=false
+2026-12-18T21:17:26.548Z triage: #105 labels=tests,safe-autofix safe=true
+2026-12-18T21:17:26.549Z crew: checkpointed after triage_all
+2026-12-18T21:17:26.549Z crew: start step dispatch_fixes
+2026-12-18T21:17:26.555Z tirion: running --prompt (142 chars)
+2026-12-18T21:17:29.371Z tirion: exit=0 ok=true
+2026-12-18T21:17:29.373Z dispatch: fixed #101 action=docs_typo_fixed tirion=true
+2026-12-18T21:17:29.375Z dispatch: skip #102 duplicate of #101
+2026-12-18T21:17:29.379Z tirion: running --prompt (146 chars)
+2026-12-18T21:17:33.854Z tirion: exit=0 ok=true
+2026-12-18T21:17:33.854Z dispatch: fixed #103 action=health_endpoint_added tirion=true
+2026-12-18T21:17:33.855Z dispatch: defer #104 (needs human)
+2026-12-18T21:17:33.860Z tirion: running --prompt (153 chars)
+2026-12-18T21:17:37.084Z tirion: exit=0 ok=true
+2026-12-18T21:17:37.084Z dispatch: fixed #105 action=flaky_clock_removed tirion=true
+2026-12-18T21:17:37.089Z crew: checkpointed after dispatch_fixes
+2026-12-18T21:17:37.089Z crew: start step omega_morning_draft
+2026-12-18T21:17:37.095Z omega: morning reporter failed (Agent contract blocked:
+$.model: No provider is registered for model 'null-gateway'. Register a provider matching the agent's model id: providers: [model] for createOmega/runAgent, or registry.register(model) on a ProviderRegistry for createAgentContract/OmegaRuntime. runAgent's providerFromModel is consulted only for vendor:model ids when no providers are given.); using deterministic draft
+2026-12-18T21:17:37.096Z crew: checkpointed after omega_morning_draft
+2026-12-18T21:17:37.096Z crew: start step write_morning_report
+2026-12-18T21:17:37.097Z morning: wrote /app/reports/morning-2026-12-18.md
+2026-12-18T21:17:37.098Z crew: checkpointed after write_morning_report
+2026-12-18T21:17:37.098Z crew: night shift complete
+2026-12-18T21:17:37.098Z night-long: cycle 2 done fixed=3 deferred=1
+2026-12-18T21:17:37.098Z night-long: sleeping 1200s until next cycle
+2026-12-18T21:37:37.119Z night-long: cycle 3 begin
+2026-12-18T21:37:37.120Z crew: fresh run
+2026-12-18T21:37:37.120Z crew: start step boot
+2026-12-18T21:37:37.120Z crew: boot LatchKeep night shift
+2026-12-18T21:37:37.121Z crew: checkpointed after boot
+2026-12-18T21:37:37.121Z crew: start step triage_all
+2026-12-18T21:37:37.121Z triage: #101 labels=documentation,safe-autofix safe=true
+2026-12-18T21:37:37.121Z triage: #102 labels=duplicate,safe-autofix safe=true
+2026-12-18T21:37:37.122Z triage: #103 labels=enhancement,safe-autofix safe=true
+2026-12-18T21:37:37.123Z triage: #104 labels=needs-human safe=false
+2026-12-18T21:37:37.123Z triage: #105 labels=tests,safe-autofix safe=true
+2026-12-18T21:37:37.124Z crew: checkpointed after triage_all
+2026-12-18T21:37:37.124Z crew: start step dispatch_fixes
+2026-12-18T21:37:37.128Z tirion: running --prompt (142 chars)
+2026-12-18T21:37:38.932Z tirion: exit=0 ok=true
+2026-12-18T21:37:38.933Z dispatch: fixed #101 action=docs_typo_fixed tirion=true
+2026-12-18T21:37:38.933Z dispatch: skip #102 duplicate of #101
+2026-12-18T21:37:38.938Z tirion: running --prompt (146 chars)
+2026-12-18T21:37:41.056Z tirion: exit=0 ok=true
+2026-12-18T21:37:41.057Z dispatch: fixed #103 action=health_endpoint_added tirion=true
+2026-12-18T21:37:41.058Z dispatch: defer #104 (needs human)
+2026-12-18T21:37:41.063Z tirion: running --prompt (153 chars)
+2026-12-18T21:37:44.502Z tirion: exit=0 ok=true
+2026-12-18T21:37:44.503Z dispatch: fixed #105 action=flaky_clock_removed tirion=true
+2026-12-18T21:37:44.505Z crew: checkpointed after dispatch_fixes
+2026-12-18T21:37:44.505Z crew: start step omega_morning_draft
+2026-12-18T21:37:44.513Z omega: morning reporter failed (Agent contract blocked:
+$.model: No provider is registered for model 'null-gateway'. Register a provider matching the agent's model id: providers: [model] for createOmega/runAgent, or registry.register(model) on a ProviderRegistry for createAgentContract/OmegaRuntime. runAgent's providerFromModel is consulted only for vendor:model ids when no providers are given.); using deterministic draft
+2026-12-18T21:37:44.514Z crew: checkpointed after omega_morning_draft
+2026-12-18T21:37:44.514Z crew: start step write_morning_report
+2026-12-18T21:37:44.514Z morning: wrote /app/reports/morning-2026-12-18.md
+2026-12-18T21:37:44.515Z crew: checkpointed after write_morning_report
+2026-12-18T21:37:44.515Z crew: night shift complete
+2026-12-18T21:37:44.516Z night-long: cycle 3 done fixed=3 deferred=1
+2026-12-18T21:37:44.516Z night-long: sleeping 1200s until next cycle
+2026-12-18T21:57:44.612Z night-long: cycle 4 begin
+2026-12-18T21:57:44.612Z crew: fresh run
+2026-12-18T21:57:44.612Z crew: start step boot
+2026-12-18T21:57:44.612Z crew: boot LatchKeep night shift
+2026-12-18T21:57:44.613Z crew: checkpointed after boot
+2026-12-18T21:57:44.614Z crew: start step triage_all
+2026-12-18T21:57:44.614Z triage: #101 labels=documentation,safe-autofix safe=true
+2026-12-18T21:57:44.614Z triage: #102 labels=duplicate,safe-autofix safe=true
+2026-12-18T21:57:44.614Z triage: #103 labels=enhancement,safe-autofix safe=true
+2026-12-18T21:57:44.614Z triage: #104 labels=needs-human safe=false
+2026-12-18T21:57:44.614Z triage: #105 labels=tests,safe-autofix safe=true
+2026-12-18T21:57:44.615Z crew: checkpointed after triage_all
+2026-12-18T21:57:44.615Z crew: start step dispatch_fixes
+2026-12-18T21:57:44.619Z tirion: running --prompt (142 chars)
+2026-12-18T21:57:47.294Z tirion: exit=0 ok=true
+2026-12-18T21:57:47.295Z dispatch: fixed #101 action=docs_typo_fixed tirion=true
+2026-12-18T21:57:47.297Z dispatch: skip #102 duplicate of #101
+2026-12-18T21:57:47.301Z tirion: running --prompt (146 chars)
+2026-12-18T21:57:52.659Z tirion: exit=0 ok=true
+2026-12-18T21:57:52.660Z dispatch: fixed #103 action=health_endpoint_added tirion=true
+2026-12-18T21:57:52.661Z dispatch: defer #104 (needs human)
+2026-12-18T21:57:52.667Z tirion: running --prompt (153 chars)
+2026-12-18T21:57:54.834Z tirion: exit=0 ok=true
+2026-12-18T21:57:54.836Z dispatch: fixed #105 action=flaky_clock_removed tirion=true
+2026-12-18T21:57:54.837Z crew: checkpointed after dispatch_fixes
+2026-12-18T21:57:54.837Z crew: start step omega_morning_draft
+2026-12-18T21:57:54.841Z omega: morning reporter failed (Agent contract blocked:
+$.model: No provider is registered for model 'null-gateway'. Register a provider matching the agent's model id: providers: [model] for createOmega/runAgent, or registry.register(model) on a ProviderRegistry for createAgentContract/OmegaRuntime. runAgent's providerFromModel is consulted only for vendor:model ids when no providers are given.); using deterministic draft
+2026-12-18T21:57:54.841Z crew: checkpointed after omega_morning_draft
+2026-12-18T21:57:54.841Z crew: start step write_morning_report
+2026-12-18T21:57:54.842Z morning: wrote /app/reports/morning-2026-12-18.md
+2026-12-18T21:57:54.842Z crew: checkpointed after write_morning_report
+2026-12-18T21:57:54.842Z crew: night shift complete
+2026-12-18T21:57:54.842Z night-long: cycle 4 done fixed=3 deferred=1
+2026-12-18T21:57:54.842Z night-long: sleeping 1200s until next cycle
+2026-12-18T22:17:54.883Z night-long: cycle 5 begin
+2026-12-18T22:17:54.884Z crew: fresh run
+2026-12-18T22:17:54.884Z crew: start step boot
+2026-12-18T22:17:54.884Z crew: boot LatchKeep night shift
+2026-12-18T22:17:54.885Z crew: checkpointed after boot
+2026-12-18T22:17:54.885Z crew: start step triage_all
+2026-12-18T22:17:54.885Z triage: #101 labels=documentation,safe-autofix safe=true
+2026-12-18T22:17:54.885Z triage: #102 labels=duplicate,safe-autofix safe=true
+2026-12-18T22:17:54.885Z triage: #103 labels=enhancement,safe-autofix safe=true
+2026-12-18T22:17:54.885Z triage: #104 labels=needs-human safe=false
+2026-12-18T22:17:54.885Z triage: #105 labels=tests,safe-autofix safe=true
+2026-12-18T22:17:54.886Z crew: checkpointed after triage_all
+2026-12-18T22:17:54.886Z crew: start step dispatch_fixes
+2026-12-18T22:17:54.891Z tirion: running --prompt (142 chars)
+2026-12-18T22:17:57.005Z tirion: exit=0 ok=true
+2026-12-18T22:17:57.005Z dispatch: fixed #101 action=docs_typo_fixed tirion=true
+2026-12-18T22:17:57.006Z dispatch: skip #102 duplicate of #101
+2026-12-18T22:17:57.010Z tirion: running --prompt (146 chars)
+2026-12-18T22:18:11.966Z tirion: exit=0 ok=true
+2026-12-18T22:18:11.967Z dispatch: fixed #103 action=health_endpoint_added tirion=true
+2026-12-18T22:18:11.968Z dispatch: defer #104 (needs human)
+2026-12-18T22:18:11.974Z tirion: running --prompt (153 chars)
+2026-12-18T22:18:14.974Z tirion: exit=0 ok=true
+2026-12-18T22:18:14.975Z dispatch: fixed #105 action=flaky_clock_removed tirion=true
+2026-12-18T22:18:14.977Z crew: checkpointed after dispatch_fixes
+2026-12-18T22:18:14.977Z crew: start step omega_morning_draft
+2026-12-18T22:18:14.984Z omega: morning reporter failed (Agent contract blocked:
+$.model: No provider is registered for model 'null-gateway'. Register a provider matching the agent's model id: providers: [model] for createOmega/runAgent, or registry.register(model) on a ProviderRegistry for createAgentContract/OmegaRuntime. runAgent's providerFromModel is consulted only for vendor:model ids when no providers are given.); using deterministic draft
+2026-12-18T22:18:14.985Z crew: checkpointed after omega_morning_draft
+2026-12-18T22:18:14.985Z crew: start step write_morning_report
+2026-12-18T22:18:14.986Z morning: wrote /app/reports/morning-2026-12-18.md
+2026-12-18T22:18:14.987Z crew: checkpointed after write_morning_report
+2026-12-18T22:18:14.987Z crew: night shift complete
+2026-12-18T22:18:14.987Z night-long: cycle 5 done fixed=3 deferred=1
+2026-12-18T22:18:14.987Z night-long: sleeping 1200s until next cycle
+2026-12-18T22:38:15.060Z night-long: cycle 6 begin
+2026-12-18T22:38:15.061Z crew: fresh run
+2026-12-18T22:38:15.061Z crew: start step boot
+2026-12-18T22:38:15.061Z crew: boot LatchKeep night shift
+2026-12-18T22:38:15.062Z crew: checkpointed after boot
+2026-12-18T22:38:15.062Z crew: start step triage_all
+2026-12-18T22:38:15.062Z triage: #101 labels=documentation,safe-autofix safe=true
+2026-12-18T22:38:15.062Z triage: #102 labels=duplicate,safe-autofix safe=true
+2026-12-18T22:38:15.062Z triage: #103 labels=enhancement,safe-autofix safe=true
+2026-12-18T22:38:15.062Z triage: #104 labels=needs-human safe=false
+2026-12-18T22:38:15.062Z triage: #105 labels=tests,safe-autofix safe=true
+2026-12-18T22:38:15.063Z crew: checkpointed after triage_all
+2026-12-18T22:38:15.063Z crew: start step dispatch_fixes
+2026-12-18T22:38:15.067Z tirion: running --prompt (142 chars)
+2026-12-18T22:38:20.751Z tirion: exit=0 ok=true
+2026-12-18T22:38:20.752Z dispatch: fixed #101 action=docs_typo_fixed tirion=true
+2026-12-18T22:38:20.753Z dispatch: skip #102 duplicate of #101
+2026-12-18T22:38:20.757Z tirion: running --prompt (146 chars)
+2026-12-18T22:38:22.980Z tirion: exit=0 ok=true
+2026-12-18T22:38:22.981Z dispatch: fixed #103 action=health_endpoint_added tirion=true
+2026-12-18T22:38:22.982Z dispatch: defer #104 (needs human)
+2026-12-18T22:38:22.988Z tirion: running --prompt (153 chars)
+2026-12-18T22:38:24.886Z tirion: exit=0 ok=true
+2026-12-18T22:38:24.887Z dispatch: fixed #105 action=flaky_clock_removed tirion=true
+2026-12-18T22:38:24.889Z crew: checkpointed after dispatch_fixes
+2026-12-18T22:38:24.889Z crew: start step omega_morning_draft
+2026-12-18T22:38:24.893Z omega: morning reporter failed (Agent contract blocked:
+$.model: No provider is registered for model 'null-gateway'. Register a provider matching the agent's model id: providers: [model] for createOmega/runAgent, or registry.register(model) on a ProviderRegistry for createAgentContract/OmegaRuntime. runAgent's providerFromModel is consulted only for vendor:model ids when no providers are given.); using deterministic draft
+2026-12-18T22:38:24.893Z crew: checkpointed after omega_morning_draft
+2026-12-18T22:38:24.893Z crew: start step write_morning_report
+2026-12-18T22:38:24.895Z morning: wrote /app/reports/morning-2026-12-18.md
+2026-12-18T22:38:24.895Z crew: checkpointed after write_morning_report
+2026-12-18T22:38:24.895Z crew: night shift complete
+2026-12-18T22:38:24.895Z night-long: cycle 6 done fixed=3 deferred=1
+2026-12-18T22:38:24.895Z night-long: sleeping 1200s until next cycle
+2026-12-18T22:58:24.996Z night-long: cycle 7 begin
+2026-12-18T22:58:24.996Z crew: fresh run
+2026-12-18T22:58:24.997Z crew: start step boot
+2026-12-18T22:58:24.997Z crew: boot LatchKeep night shift
+2026-12-18T22:58:24.998Z crew: checkpointed after boot
+2026-12-18T22:58:24.998Z crew: start step triage_all
+2026-12-18T22:58:24.998Z triage: #101 labels=documentation,safe-autofix safe=true
+2026-12-18T22:58:24.998Z triage: #102 labels=duplicate,safe-autofix safe=true
+2026-12-18T22:58:24.998Z triage: #103 labels=enhancement,safe-autofix safe=true
+2026-12-18T22:58:24.998Z triage: #104 labels=needs-human safe=false
+2026-12-18T22:58:24.998Z triage: #105 labels=tests,safe-autofix safe=true
+2026-12-18T22:58:25.000Z crew: checkpointed after triage_all
+2026-12-18T22:58:25.000Z crew: start step dispatch_fixes
+2026-12-18T22:58:25.004Z tirion: running --prompt (142 chars)
+2026-12-18T22:58:27.151Z tirion: exit=0 ok=true
+2026-12-18T22:58:27.151Z dispatch: fixed #101 action=docs_typo_fixed tirion=true
+2026-12-18T22:58:27.152Z dispatch: skip #102 duplicate of #101
+2026-12-18T22:58:27.156Z tirion: running --prompt (146 chars)
+2026-12-18T22:58:31.396Z tirion: exit=0 ok=true
+2026-12-18T22:58:31.397Z dispatch: fixed #103 action=health_endpoint_added tirion=true
+2026-12-18T22:58:31.399Z dispatch: defer #104 (needs human)
+2026-12-18T22:58:31.405Z tirion: running --prompt (153 chars)
+2026-12-18T22:58:33.552Z tirion: exit=0 ok=true
+2026-12-18T22:58:33.553Z dispatch: fixed #105 action=flaky_clock_removed tirion=true
+2026-12-18T22:58:33.556Z crew: checkpointed after dispatch_fixes
+2026-12-18T22:58:33.556Z crew: start step omega_morning_draft
+2026-12-18T22:58:33.567Z omega: morning reporter failed (Agent contract blocked:
+$.model: No provider is registered for model 'null-gateway'. Register a provider matching the agent's model id: providers: [model] for createOmega/runAgent, or registry.register(model) on a ProviderRegistry for createAgentContract/OmegaRuntime. runAgent's providerFromModel is consulted only for vendor:model ids when no providers are given.); using deterministic draft
+2026-12-18T22:58:33.568Z crew: checkpointed after omega_morning_draft
+2026-12-18T22:58:33.569Z crew: start step write_morning_report
+2026-12-18T22:58:33.570Z morning: wrote /app/reports/morning-2026-12-18.md
+2026-12-18T22:58:33.571Z crew: checkpointed after write_morning_report
+2026-12-18T22:58:33.571Z crew: night shift complete
+2026-12-18T22:58:33.571Z night-long: cycle 7 done fixed=3 deferred=1
+2026-12-18T22:58:33.572Z night-long: sleeping 1200s until next cycle
+2026-12-18T23:18:33.656Z night-long: cycle 8 begin
+2026-12-18T23:18:33.656Z crew: fresh run
+2026-12-18T23:18:33.657Z crew: start step boot
+2026-12-18T23:18:33.657Z crew: boot LatchKeep night shift
+2026-12-18T23:18:33.658Z crew: checkpointed after boot
+2026-12-18T23:18:33.658Z crew: start step triage_all
+2026-12-18T23:18:33.658Z triage: #101 labels=documentation,safe-autofix safe=true
+2026-12-18T23:18:33.658Z triage: #102 labels=duplicate,safe-autofix safe=true
+2026-12-18T23:18:33.658Z triage: #103 labels=enhancement,safe-autofix safe=true
+2026-12-18T23:18:33.658Z triage: #104 labels=needs-human safe=false
+2026-12-18T23:18:33.658Z triage: #105 labels=tests,safe-autofix safe=true
+2026-12-18T23:18:33.659Z crew: checkpointed after triage_all
+2026-12-18T23:18:33.659Z crew: start step dispatch_fixes
+2026-12-18T23:18:33.664Z tirion: running --prompt (142 chars)
+2026-12-18T23:18:39.177Z tirion: exit=0 ok=true
+2026-12-18T23:18:39.178Z dispatch: fixed #101 action=docs_typo_fixed tirion=true
+2026-12-18T23:18:39.179Z dispatch: skip #102 duplicate of #101
+2026-12-18T23:18:39.183Z tirion: running --prompt (146 chars)
+2026-12-18T23:18:41.102Z tirion: exit=0 ok=true
+2026-12-18T23:18:41.103Z dispatch: fixed #103 action=health_endpoint_added tirion=true
+2026-12-18T23:18:41.105Z dispatch: defer #104 (needs human)
+2026-12-18T23:18:41.111Z tirion: running --prompt (153 chars)
+2026-12-18T23:18:42.976Z tirion: exit=0 ok=true
+2026-12-18T23:18:42.977Z dispatch: fixed #105 action=flaky_clock_removed tirion=true
+2026-12-18T23:18:42.980Z crew: checkpointed after dispatch_fixes
+2026-12-18T23:18:42.980Z crew: start step omega_morning_draft
+2026-12-18T23:18:43.000Z omega: morning reporter failed (Agent contract blocked:
+$.model: No provider is registered for model 'null-gateway'. Register a provider matching the agent's model id: providers: [model] for createOmega/runAgent, or registry.register(model) on a ProviderRegistry for createAgentContract/OmegaRuntime. runAgent's providerFromModel is consulted only for vendor:model ids when no providers are given.); using deterministic draft
+2026-12-18T23:18:43.001Z crew: checkpointed after omega_morning_draft
+2026-12-18T23:18:43.001Z crew: start step write_morning_report
+2026-12-18T23:18:43.001Z morning: wrote /app/reports/morning-2026-12-18.md
+2026-12-18T23:18:43.002Z crew: checkpointed after write_morning_report
+2026-12-18T23:18:43.003Z crew: night shift complete
+2026-12-18T23:18:43.003Z night-long: cycle 8 done fixed=3 deferred=1
+2026-12-18T23:18:43.003Z night-long: sleeping 1200s until next cycle
+2026-12-18T23:38:43.066Z night-long: cycle 9 begin
+2026-12-18T23:38:43.066Z crew: fresh run
+2026-12-18T23:38:43.066Z crew: start step boot
+2026-12-18T23:38:43.066Z crew: boot LatchKeep night shift
+2026-12-18T23:38:43.067Z crew: checkpointed after boot
+2026-12-18T23:38:43.067Z crew: start step triage_all
+2026-12-18T23:38:43.067Z triage: #101 labels=documentation,safe-autofix safe=true
+2026-12-18T23:38:43.067Z triage: #102 labels=duplicate,safe-autofix safe=true
+2026-12-18T23:38:43.067Z triage: #103 labels=enhancement,safe-autofix safe=true
+2026-12-18T23:38:43.067Z triage: #104 labels=needs-human safe=false
+2026-12-18T23:38:43.067Z triage: #105 labels=tests,safe-autofix safe=true
+2026-12-18T23:38:43.068Z crew: checkpointed after triage_all
+2026-12-18T23:38:43.068Z crew: start step dispatch_fixes
+2026-12-18T23:38:43.072Z tirion: running --prompt (142 chars)
+2026-12-18T23:38:45.260Z tirion: exit=0 ok=true
+2026-12-18T23:38:45.261Z dispatch: fixed #101 action=docs_typo_fixed tirion=true
+2026-12-18T23:38:45.262Z dispatch: skip #102 duplicate of #101
+2026-12-18T23:38:45.266Z tirion: running --prompt (146 chars)
+2026-12-18T23:38:47.088Z tirion: exit=0 ok=true
+2026-12-18T23:38:47.088Z dispatch: fixed #103 action=health_endpoint_added tirion=true
+2026-12-18T23:38:47.089Z dispatch: defer #104 (needs human)
+2026-12-18T23:38:47.093Z tirion: running --prompt (153 chars)
+2026-12-18T23:38:48.874Z tirion: exit=0 ok=true
+2026-12-18T23:38:48.875Z dispatch: fixed #105 action=flaky_clock_removed tirion=true
+2026-12-18T23:38:48.876Z crew: checkpointed after dispatch_fixes
+2026-12-18T23:38:48.876Z crew: start step omega_morning_draft
+2026-12-18T23:38:48.888Z omega: morning reporter failed (Agent contract blocked:
+$.model: No provider is registered for model 'null-gateway'. Register a provider matching the agent's model id: providers: [model] for createOmega/runAgent, or registry.register(model) on a ProviderRegistry for createAgentContract/OmegaRuntime. runAgent's providerFromModel is consulted only for vendor:model ids when no providers are given.); using deterministic draft
+2026-12-18T23:38:48.889Z crew: checkpointed after omega_morning_draft
+2026-12-18T23:38:48.889Z crew: start step write_morning_report
+2026-12-18T23:38:48.889Z morning: wrote /app/reports/morning-2026-12-18.md
+2026-12-18T23:38:48.890Z crew: checkpointed after write_morning_report
+2026-12-18T23:38:48.890Z crew: night shift complete
+2026-12-18T23:38:48.890Z night-long: cycle 9 done fixed=3 deferred=1
+2026-12-18T23:38:48.890Z night-long: sleeping 1200s until next cycle
+2026-12-18T23:58:48.929Z night-long: cycle 10 begin
+2026-12-18T23:58:48.930Z crew: fresh run
+2026-12-18T23:58:48.930Z crew: start step boot
+2026-12-18T23:58:48.930Z crew: boot LatchKeep night shift
+2026-12-18T23:58:48.931Z crew: checkpointed after boot
+2026-12-18T23:58:48.931Z crew: start step triage_all
+2026-12-18T23:58:48.931Z triage: #101 labels=documentation,safe-autofix safe=true
+2026-12-18T23:58:48.931Z triage: #102 labels=duplicate,safe-autofix safe=true
+2026-12-18T23:58:48.931Z triage: #103 labels=enhancement,safe-autofix safe=true
+2026-12-18T23:58:48.931Z triage: #104 labels=needs-human safe=false
+2026-12-18T23:58:48.931Z triage: #105 labels=tests,safe-autofix safe=true
+2026-12-18T23:58:48.931Z crew: checkpointed after triage_all
+2026-12-18T23:58:48.931Z crew: start step dispatch_fixes
+2026-12-18T23:58:48.935Z tirion: running --prompt (142 chars)
+2026-12-18T23:58:51.017Z tirion: exit=0 ok=true
+2026-12-18T23:58:51.018Z dispatch: fixed #101 action=docs_typo_fixed tirion=true
+2026-12-18T23:58:51.018Z dispatch: skip #102 duplicate of #101
+2026-12-18T23:58:51.023Z tirion: running --prompt (146 chars)
+2026-12-18T23:58:52.907Z tirion: exit=0 ok=true
+2026-12-18T23:58:52.907Z dispatch: fixed #103 action=health_endpoint_added tirion=true
+2026-12-18T23:58:52.909Z dispatch: defer #104 (needs human)
+2026-12-18T23:58:52.914Z tirion: running --prompt (153 chars)
+2026-12-18T23:58:54.836Z tirion: exit=0 ok=true
+2026-12-18T23:58:54.837Z dispatch: fixed #105 action=flaky_clock_removed tirion=true
+2026-12-18T23:58:54.841Z crew: checkpointed after dispatch_fixes
+2026-12-18T23:58:54.842Z crew: start step omega_morning_draft
+2026-12-18T23:58:54.846Z omega: morning reporter failed (Agent contract blocked:
+$.model: No provider is registered for model 'null-gateway'. Register a provider matching the agent's model id: providers: [model] for createOmega/runAgent, or registry.register(model) on a ProviderRegistry for createAgentContract/OmegaRuntime. runAgent's providerFromModel is consulted only for vendor:model ids when no providers are given.); using deterministic draft
+2026-12-18T23:58:54.847Z crew: checkpointed after omega_morning_draft
+2026-12-18T23:58:54.847Z crew: start step write_morning_report
+2026-12-18T23:58:54.848Z morning: wrote /app/reports/morning-2026-12-18.md
+2026-12-18T23:58:54.849Z crew: checkpointed after write_morning_report
+2026-12-18T23:58:54.849Z crew: night shift complete
+2026-12-18T23:58:54.849Z night-long: cycle 10 done fixed=3 deferred=1
+2026-12-18T23:58:54.849Z night-long: sleeping 1200s until next cycle
+2026-12-19T00:18:54.938Z night-long: cycle 11 begin
+2026-12-19T00:18:54.939Z crew: fresh run
+2026-12-19T00:18:54.939Z crew: start step boot
+2026-12-19T00:18:54.939Z crew: boot LatchKeep night shift
+2026-12-19T00:18:54.940Z crew: checkpointed after boot
+2026-12-19T00:18:54.940Z crew: start step triage_all
+2026-12-19T00:18:54.940Z triage: #101 labels=documentation,safe-autofix safe=true
+2026-12-19T00:18:54.940Z triage: #102 labels=duplicate,safe-autofix safe=true
+2026-12-19T00:18:54.940Z triage: #103 labels=enhancement,safe-autofix safe=true
+2026-12-19T00:18:54.940Z triage: #104 labels=needs-human safe=false
+2026-12-19T00:18:54.940Z triage: #105 labels=tests,safe-autofix safe=true
+2026-12-19T00:18:54.941Z crew: checkpointed after triage_all
+2026-12-19T00:18:54.941Z crew: start step dispatch_fixes
+2026-12-19T00:18:54.946Z tirion: running --prompt (142 chars)
+2026-12-19T00:18:57.018Z tirion: exit=0 ok=true
+2026-12-19T00:18:57.018Z dispatch: fixed #101 action=docs_typo_fixed tirion=true
+2026-12-19T00:18:57.020Z dispatch: skip #102 duplicate of #101
+2026-12-19T00:18:57.025Z tirion: running --prompt (146 chars)
+2026-12-19T00:18:58.888Z tirion: exit=0 ok=true
+2026-12-19T00:18:58.889Z dispatch: fixed #103 action=health_endpoint_added tirion=true
+2026-12-19T00:18:58.890Z dispatch: defer #104 (needs human)
+2026-12-19T00:18:58.896Z tirion: running --prompt (153 chars)
+2026-12-19T00:19:00.787Z tirion: exit=0 ok=true
+2026-12-19T00:19:00.787Z dispatch: fixed #105 action=flaky_clock_removed tirion=true
+2026-12-19T00:19:00.789Z crew: checkpointed after dispatch_fixes
+2026-12-19T00:19:00.789Z crew: start step omega_morning_draft
+2026-12-19T00:19:00.795Z omega: morning reporter failed (Agent contract blocked:
+$.model: No provider is registered for model 'null-gateway'. Register a provider matching the agent's model id: providers: [model] for createOmega/runAgent, or registry.register(model) on a ProviderRegistry for createAgentContract/OmegaRuntime. runAgent's providerFromModel is consulted only for vendor:model ids when no providers are given.); using deterministic draft
+2026-12-19T00:19:00.795Z crew: checkpointed after omega_morning_draft
+2026-12-19T00:19:00.795Z crew: start step write_morning_report
+2026-12-19T00:19:00.795Z morning: wrote /app/reports/morning-2026-12-19.md
+2026-12-19T00:19:00.796Z crew: checkpointed after write_morning_report
+2026-12-19T00:19:00.796Z crew: night shift complete
+2026-12-19T00:19:00.797Z night-long: cycle 11 done fixed=3 deferred=1
+2026-12-19T00:19:00.797Z night-long: sleeping 1200s until next cycle
+2026-12-19T00:39:00.890Z night-long: cycle 12 begin
+2026-12-19T00:39:00.891Z crew: fresh run
+2026-12-19T00:39:00.891Z crew: start step boot
+2026-12-19T00:39:00.891Z crew: boot LatchKeep night shift
+2026-12-19T00:39:00.892Z crew: checkpointed after boot
+2026-12-19T00:39:00.892Z crew: start step triage_all
+2026-12-19T00:39:00.892Z triage: #101 labels=documentation,safe-autofix safe=true
+2026-12-19T00:39:00.892Z triage: #102 labels=duplicate,safe-autofix safe=true
+2026-12-19T00:39:00.892Z triage: #103 labels=enhancement,safe-autofix safe=true
+2026-12-19T00:39:00.892Z triage: #104 labels=needs-human safe=false
+2026-12-19T00:39:00.892Z triage: #105 labels=tests,safe-autofix safe=true
+2026-12-19T00:39:00.893Z crew: checkpointed after triage_all
+2026-12-19T00:39:00.893Z crew: start step dispatch_fixes
+2026-12-19T00:39:00.897Z tirion: running --prompt (142 chars)
+2026-12-19T00:39:03.161Z tirion: exit=0 ok=true
+2026-12-19T00:39:03.162Z dispatch: fixed #101 action=docs_typo_fixed tirion=true
+2026-12-19T00:39:03.163Z dispatch: skip #102 duplicate of #101
+2026-12-19T00:39:03.168Z tirion: running --prompt (146 chars)
+2026-12-19T00:39:05.170Z tirion: exit=0 ok=true
+2026-12-19T00:39:05.171Z dispatch: fixed #103 action=health_endpoint_added tirion=true
+2026-12-19T00:39:05.172Z dispatch: defer #104 (needs human)
+2026-12-19T00:39:05.178Z tirion: running --prompt (153 chars)
+2026-12-19T00:39:06.918Z tirion: exit=0 ok=true
+2026-12-19T00:39:06.918Z dispatch: fixed #105 action=flaky_clock_removed tirion=true
+2026-12-19T00:39:06.920Z crew: checkpointed after dispatch_fixes
+2026-12-19T00:39:06.921Z crew: start step omega_morning_draft
+2026-12-19T00:39:06.925Z omega: morning reporter failed (Agent contract blocked:
+$.model: No provider is registered for model 'null-gateway'. Register a provider matching the agent's model id: providers: [model] for createOmega/runAgent, or registry.register(model) on a ProviderRegistry for createAgentContract/OmegaRuntime. runAgent's providerFromModel is consulted only for vendor:model ids when no providers are given.); using deterministic draft
+2026-12-19T00:39:06.925Z crew: checkpointed after omega_morning_draft
+2026-12-19T00:39:06.926Z crew: start step write_morning_report
+2026-12-19T00:39:06.926Z morning: wrote /app/reports/morning-2026-12-19.md
+2026-12-19T00:39:06.927Z crew: checkpointed after write_morning_report
+2026-12-19T00:39:06.927Z crew: night shift complete
+2026-12-19T00:39:06.927Z night-long: cycle 12 done fixed=3 deferred=1
+2026-12-19T00:39:06.927Z night-long: sleeping 1200s until next cycle
+2026-12-19T00:59:06.946Z night-long: cycle 13 begin
+2026-12-19T00:59:06.946Z crew: fresh run
+2026-12-19T00:59:06.946Z crew: start step boot
+2026-12-19T00:59:06.946Z crew: boot LatchKeep night shift
+2026-12-19T00:59:06.947Z crew: checkpointed after boot
+2026-12-19T00:59:06.947Z crew: start step triage_all
+2026-12-19T00:59:06.947Z triage: #101 labels=documentation,safe-autofix safe=true
+2026-12-19T00:59:06.947Z triage: #102 labels=duplicate,safe-autofix safe=true
+2026-12-19T00:59:06.947Z triage: #103 labels=enhancement,safe-autofix safe=true
+2026-12-19T00:59:06.947Z triage: #104 labels=needs-human safe=false
+2026-12-19T00:59:06.947Z triage: #105 labels=tests,safe-autofix safe=true
+2026-12-19T00:59:06.947Z crew: checkpointed after triage_all
+2026-12-19T00:59:06.947Z crew: start step dispatch_fixes
+2026-12-19T00:59:06.952Z tirion: running --prompt (142 chars)
+2026-12-19T00:59:08.755Z tirion: exit=0 ok=true
+2026-12-19T00:59:08.756Z dispatch: fixed #101 action=docs_typo_fixed tirion=true
+2026-12-19T00:59:08.757Z dispatch: skip #102 duplicate of #101
+2026-12-19T00:59:08.761Z tirion: running --prompt (146 chars)
+2026-12-19T00:59:10.763Z tirion: exit=0 ok=true
+2026-12-19T00:59:10.763Z dispatch: fixed #103 action=health_endpoint_added tirion=true
+2026-12-19T00:59:10.765Z dispatch: defer #104 (needs human)
+2026-12-19T00:59:10.770Z tirion: running --prompt (153 chars)
+2026-12-19T00:59:12.573Z tirion: exit=0 ok=true
+2026-12-19T00:59:12.574Z dispatch: fixed #105 action=flaky_clock_removed tirion=true
+2026-12-19T00:59:12.576Z crew: checkpointed after dispatch_fixes
+2026-12-19T00:59:12.576Z crew: start step omega_morning_draft
+2026-12-19T00:59:12.581Z omega: morning reporter failed (Agent contract blocked:
+$.model: No provider is registered for model 'null-gateway'. Register a provider matching the agent's model id: providers: [model] for createOmega/runAgent, or registry.register(model) on a ProviderRegistry for createAgentContract/OmegaRuntime. runAgent's providerFromModel is consulted only for vendor:model ids when no providers are given.); using deterministic draft
+2026-12-19T00:59:12.581Z crew: checkpointed after omega_morning_draft
+2026-12-19T00:59:12.581Z crew: start step write_morning_report
+2026-12-19T00:59:12.582Z morning: wrote /app/reports/morning-2026-12-19.md
+2026-12-19T00:59:12.583Z crew: checkpointed after write_morning_report
+2026-12-19T00:59:12.583Z crew: night shift complete
+2026-12-19T00:59:12.583Z night-long: cycle 13 done fixed=3 deferred=1
+2026-12-19T00:59:12.583Z night-long: sleeping 1200s until next cycle
+2026-12-19T01:19:12.680Z night-long: cycle 14 begin
+2026-12-19T01:19:12.680Z crew: fresh run
+2026-12-19T01:19:12.681Z crew: start step boot
+2026-12-19T01:19:12.681Z crew: boot LatchKeep night shift
+2026-12-19T01:19:12.682Z crew: checkpointed after boot
+2026-12-19T01:19:12.682Z crew: start step triage_all
+2026-12-19T01:19:12.682Z triage: #101 labels=documentation,safe-autofix safe=true
+2026-12-19T01:19:12.682Z triage: #102 labels=duplicate,safe-autofix safe=true
+2026-12-19T01:19:12.682Z triage: #103 labels=enhancement,safe-autofix safe=true
+2026-12-19T01:19:12.682Z triage: #104 labels=needs-human safe=false
+2026-12-19T01:19:12.682Z triage: #105 labels=tests,safe-autofix safe=true
+2026-12-19T01:19:12.683Z crew: checkpointed after triage_all
+2026-12-19T01:19:12.683Z crew: start step dispatch_fixes
+2026-12-19T01:19:12.687Z tirion: running --prompt (142 chars)
+2026-12-19T01:19:15.064Z tirion: exit=0 ok=true
+2026-12-19T01:19:15.065Z dispatch: fixed #101 action=docs_typo_fixed tirion=true
+2026-12-19T01:19:15.066Z dispatch: skip #102 duplicate of #101
+2026-12-19T01:19:15.071Z tirion: running --prompt (146 chars)
+2026-12-19T01:19:16.937Z tirion: exit=0 ok=true
+2026-12-19T01:19:16.938Z dispatch: fixed #103 action=health_endpoint_added tirion=true
+2026-12-19T01:19:16.939Z dispatch: defer #104 (needs human)
+2026-12-19T01:19:16.945Z tirion: running --prompt (153 chars)
+2026-12-19T01:19:18.795Z tirion: exit=0 ok=true
+2026-12-19T01:19:18.795Z dispatch: fixed #105 action=flaky_clock_removed tirion=true
+2026-12-19T01:19:18.797Z crew: checkpointed after dispatch_fixes
+2026-12-19T01:19:18.797Z crew: start step omega_morning_draft
+2026-12-19T01:19:18.800Z omega: morning reporter failed (Agent contract blocked:
+$.model: No provider is registered for model 'null-gateway'. Register a provider matching the agent's model id: providers: [model] for createOmega/runAgent, or registry.register(model) on a ProviderRegistry for createAgentContract/OmegaRuntime. runAgent's providerFromModel is consulted only for vendor:model ids when no providers are given.); using deterministic draft
+2026-12-19T01:19:18.800Z crew: checkpointed after omega_morning_draft
+2026-12-19T01:19:18.800Z crew: start step write_morning_report
+2026-12-19T01:19:18.800Z morning: wrote /app/reports/morning-2026-12-19.md
+2026-12-19T01:19:18.801Z crew: checkpointed after write_morning_report
+2026-12-19T01:19:18.801Z crew: night shift complete
+2026-12-19T01:19:18.801Z night-long: cycle 14 done fixed=3 deferred=1
+2026-12-19T01:19:18.801Z night-long: sleeping 1200s until next cycle
+2026-12-19T01:39:18.852Z night-long: cycle 15 begin
+2026-12-19T01:39:18.856Z crew: fresh run
+2026-12-19T01:39:18.856Z crew: start step boot
+2026-12-19T01:39:18.857Z crew: boot LatchKeep night shift
+2026-12-19T01:39:18.857Z crew: checkpointed after boot
+2026-12-19T01:39:18.857Z crew: start step triage_all
+2026-12-19T01:39:18.858Z triage: #101 labels=documentation,safe-autofix safe=true
+2026-12-19T01:39:18.858Z triage: #102 labels=duplicate,safe-autofix safe=true
+2026-12-19T01:39:18.858Z triage: #103 labels=enhancement,safe-autofix safe=true
+2026-12-19T01:39:18.858Z triage: #104 labels=needs-human safe=false
+2026-12-19T01:39:18.858Z triage: #105 labels=tests,safe-autofix safe=true
+2026-12-19T01:39:18.858Z crew: checkpointed after triage_all
+2026-12-19T01:39:18.858Z crew: start step dispatch_fixes
+2026-12-19T01:39:18.863Z tirion: running --prompt (142 chars)
+2026-12-19T01:39:20.796Z tirion: exit=0 ok=true
+2026-12-19T01:39:20.797Z dispatch: fixed #101 action=docs_typo_fixed tirion=true
+2026-12-19T01:39:20.797Z dispatch: skip #102 duplicate of #101
+2026-12-19T01:39:20.801Z tirion: running --prompt (146 chars)
+2026-12-19T01:39:22.743Z tirion: exit=0 ok=true
+2026-12-19T01:39:22.744Z dispatch: fixed #103 action=health_endpoint_added tirion=true
+2026-12-19T01:39:22.744Z dispatch: defer #104 (needs human)
+2026-12-19T01:39:22.750Z tirion: running --prompt (153 chars)
+2026-12-19T01:39:24.795Z tirion: exit=0 ok=true
+2026-12-19T01:39:24.796Z dispatch: fixed #105 action=flaky_clock_removed tirion=true
+2026-12-19T01:39:24.798Z crew: checkpointed after dispatch_fixes
+2026-12-19T01:39:24.798Z crew: start step omega_morning_draft
+2026-12-19T01:39:24.802Z omega: morning reporter failed (Agent contract blocked:
+$.model: No provider is registered for model 'null-gateway'. Register a provider matching the agent's model id: providers: [model] for createOmega/runAgent, or registry.register(model) on a ProviderRegistry for createAgentContract/OmegaRuntime. runAgent's providerFromModel is consulted only for vendor:model ids when no providers are given.); using deterministic draft
+2026-12-19T01:39:24.803Z crew: checkpointed after omega_morning_draft
+2026-12-19T01:39:24.803Z crew: start step write_morning_report
+2026-12-19T01:39:24.804Z morning: wrote /app/reports/morning-2026-12-19.md
+2026-12-19T01:39:24.805Z crew: checkpointed after write_morning_report
+2026-12-19T01:39:24.805Z crew: night shift complete
+2026-12-19T01:39:24.805Z night-long: cycle 15 done fixed=3 deferred=1
+2026-12-19T01:39:24.805Z night-long: sleeping 1200s until next cycle
+2026-12-19T01:59:24.904Z night-long: cycle 16 begin
+2026-12-19T01:59:24.905Z crew: fresh run
+2026-12-19T01:59:24.905Z crew: start step boot
+2026-12-19T01:59:24.905Z crew: boot LatchKeep night shift
+2026-12-19T01:59:24.906Z crew: checkpointed after boot
+2026-12-19T01:59:24.906Z crew: start step triage_all
+2026-12-19T01:59:24.906Z triage: #101 labels=documentation,safe-autofix safe=true
+2026-12-19T01:59:24.906Z triage: #102 labels=duplicate,safe-autofix safe=true
+2026-12-19T01:59:24.907Z triage: #103 labels=enhancement,safe-autofix safe=true
+2026-12-19T01:59:24.907Z triage: #104 labels=needs-human safe=false
+2026-12-19T01:59:24.907Z triage: #105 labels=tests,safe-autofix safe=true
+2026-12-19T01:59:24.907Z crew: checkpointed after triage_all
+2026-12-19T01:59:24.907Z crew: start step dispatch_fixes
+2026-12-19T01:59:24.912Z tirion: running --prompt (142 chars)
+2026-12-19T01:59:26.894Z tirion: exit=0 ok=true
+2026-12-19T01:59:26.895Z dispatch: fixed #101 action=docs_typo_fixed tirion=true
+2026-12-19T01:59:26.896Z dispatch: skip #102 duplicate of #101
+2026-12-19T01:59:26.901Z tirion: running --prompt (146 chars)
+2026-12-19T01:59:28.813Z tirion: exit=0 ok=true
+2026-12-19T01:59:28.813Z dispatch: fixed #103 action=health_endpoint_added tirion=true
+2026-12-19T01:59:28.814Z dispatch: defer #104 (needs human)
+2026-12-19T01:59:28.820Z tirion: running --prompt (153 chars)
+2026-12-19T01:59:30.699Z tirion: exit=0 ok=true
+2026-12-19T01:59:30.700Z dispatch: fixed #105 action=flaky_clock_removed tirion=true
+2026-12-19T01:59:30.702Z crew: checkpointed after dispatch_fixes
+2026-12-19T01:59:30.702Z crew: start step omega_morning_draft
+2026-12-19T01:59:30.706Z omega: morning reporter failed (Agent contract blocked:
+$.model: No provider is registered for model 'null-gateway'. Register a provider matching the agent's model id: providers: [model] for createOmega/runAgent, or registry.register(model) on a ProviderRegistry for createAgentContract/OmegaRuntime. runAgent's providerFromModel is consulted only for vendor:model ids when no providers are given.); using deterministic draft
+2026-12-19T01:59:30.707Z crew: checkpointed after omega_morning_draft
+2026-12-19T01:59:30.707Z crew: start step write_morning_report
+2026-12-19T01:59:30.708Z morning: wrote /app/reports/morning-2026-12-19.md
+2026-12-19T01:59:30.709Z crew: checkpointed after write_morning_report
+2026-12-19T01:59:30.709Z crew: night shift complete
+2026-12-19T01:59:30.709Z night-long: cycle 16 done fixed=3 deferred=1
+2026-12-19T01:59:30.709Z night-long: sleeping 1200s until next cycle
+2026-12-19T02:19:30.808Z night-long: cycle 17 begin
+2026-12-19T02:19:30.808Z crew: fresh run
+2026-12-19T02:19:30.809Z crew: start step boot
+2026-12-19T02:19:30.809Z crew: boot LatchKeep night shift
+2026-12-19T02:19:30.809Z crew: checkpointed after boot
+2026-12-19T02:19:30.810Z crew: start step triage_all
+2026-12-19T02:19:30.810Z triage: #101 labels=documentation,safe-autofix safe=true
+2026-12-19T02:19:30.810Z triage: #102 labels=duplicate,safe-autofix safe=true
+2026-12-19T02:19:30.810Z triage: #103 labels=enhancement,safe-autofix safe=true
+2026-12-19T02:19:30.810Z triage: #104 labels=needs-human safe=false
+2026-12-19T02:19:30.810Z triage: #105 labels=tests,safe-autofix safe=true
+2026-12-19T02:19:30.810Z crew: checkpointed after triage_all
+2026-12-19T02:19:30.810Z crew: start step dispatch_fixes
+2026-12-19T02:19:30.815Z tirion: running --prompt (142 chars)
+2026-12-19T02:19:32.744Z tirion: exit=0 ok=true
+2026-12-19T02:19:32.745Z dispatch: fixed #101 action=docs_typo_fixed tirion=true
+2026-12-19T02:19:32.745Z dispatch: skip #102 duplicate of #101
+2026-12-19T02:19:32.750Z tirion: running --prompt (146 chars)
+2026-12-19T02:19:34.751Z tirion: exit=0 ok=true
+2026-12-19T02:19:34.752Z dispatch: fixed #103 action=health_endpoint_added tirion=true
+2026-12-19T02:19:34.753Z dispatch: defer #104 (needs human)
+2026-12-19T02:19:34.758Z tirion: running --prompt (153 chars)
+2026-12-19T02:19:36.742Z tirion: exit=0 ok=true
+2026-12-19T02:19:36.742Z dispatch: fixed #105 action=flaky_clock_removed tirion=true
+2026-12-19T02:19:36.743Z crew: checkpointed after dispatch_fixes
+2026-12-19T02:19:36.743Z crew: start step omega_morning_draft
+2026-12-19T02:19:36.747Z omega: morning reporter failed (Agent contract blocked:
+$.model: No provider is registered for model 'null-gateway'. Register a provider matching the agent's model id: providers: [model] for createOmega/runAgent, or registry.register(model) on a ProviderRegistry for createAgentContract/OmegaRuntime. runAgent's providerFromModel is consulted only for vendor:model ids when no providers are given.); using deterministic draft
+2026-12-19T02:19:36.747Z crew: checkpointed after omega_morning_draft
+2026-12-19T02:19:36.747Z crew: start step write_morning_report
+2026-12-19T02:19:36.747Z morning: wrote /app/reports/morning-2026-12-19.md
+2026-12-19T02:19:36.748Z crew: checkpointed after write_morning_report
+2026-12-19T02:19:36.748Z crew: night shift complete
+2026-12-19T02:19:36.748Z night-long: cycle 17 done fixed=3 deferred=1
+2026-12-19T02:19:36.748Z night-long: sleeping 1200s until next cycle
+2026-12-19T02:39:36.835Z night-long: cycle 18 begin
+2026-12-19T02:39:36.836Z crew: fresh run
+2026-12-19T02:39:36.836Z crew: start step boot
+2026-12-19T02:39:36.836Z crew: boot LatchKeep night shift
+2026-12-19T02:39:36.837Z crew: checkpointed after boot
+2026-12-19T02:39:36.837Z crew: start step triage_all
+2026-12-19T02:39:36.837Z triage: #101 labels=documentation,safe-autofix safe=true
+2026-12-19T02:39:36.837Z triage: #102 labels=duplicate,safe-autofix safe=true
+2026-12-19T02:39:36.837Z triage: #103 labels=enhancement,safe-autofix safe=true
+2026-12-19T02:39:36.837Z triage: #104 labels=needs-human safe=false
+2026-12-19T02:39:36.837Z triage: #105 labels=tests,safe-autofix safe=true
+2026-12-19T02:39:36.837Z crew: checkpointed after triage_all
+2026-12-19T02:39:36.838Z crew: start step dispatch_fixes
+2026-12-19T02:39:36.842Z tirion: running --prompt (142 chars)
+2026-12-19T02:39:38.853Z tirion: exit=0 ok=true
+2026-12-19T02:39:38.854Z dispatch: fixed #101 action=docs_typo_fixed tirion=true
+2026-12-19T02:39:38.855Z dispatch: skip #102 duplicate of #101
+2026-12-19T02:39:38.860Z tirion: running --prompt (146 chars)
+2026-12-19T02:39:40.706Z tirion: exit=0 ok=true
+2026-12-19T02:39:40.706Z dispatch: fixed #103 action=health_endpoint_added tirion=true
+2026-12-19T02:39:40.707Z dispatch: defer #104 (needs human)
+2026-12-19T02:39:40.713Z tirion: running --prompt (153 chars)
+2026-12-19T02:39:42.726Z tirion: exit=0 ok=true
+2026-12-19T02:39:42.727Z dispatch: fixed #105 action=flaky_clock_removed tirion=true
+2026-12-19T02:39:42.729Z crew: checkpointed after dispatch_fixes
+2026-12-19T02:39:42.729Z crew: start step omega_morning_draft
+2026-12-19T02:39:42.734Z omega: morning reporter failed (Agent contract blocked:
+$.model: No provider is registered for model 'null-gateway'. Register a provider matching the agent's model id: providers: [model] for createOmega/runAgent, or registry.register(model) on a ProviderRegistry for createAgentContract/OmegaRuntime. runAgent's providerFromModel is consulted only for vendor:model ids when no providers are given.); using deterministic draft
+2026-12-19T02:39:42.735Z crew: checkpointed after omega_morning_draft
+2026-12-19T02:39:42.735Z crew: start step write_morning_report
+2026-12-19T02:39:42.736Z morning: wrote /app/reports/morning-2026-12-19.md
+2026-12-19T02:39:42.737Z crew: checkpointed after write_morning_report
+2026-12-19T02:39:42.737Z crew: night shift complete
+2026-12-19T02:39:42.737Z night-long: cycle 18 done fixed=3 deferred=1
+2026-12-19T02:39:42.737Z night-long: sleeping 1047s until next cycle
+2026-12-19T02:57:10.290Z night-long: COMPLETE after 18 cycles at 2026-12-19T02:57:10.289Z
