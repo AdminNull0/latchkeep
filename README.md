@@ -3,7 +3,7 @@
 Omega crew triages issues overnight, hands **every safe code change to Tirion** (syntax & build verified with automatic rollback on failure), and checks the **live SonarQube Cloud Quality Gate API** (`ALLOW_MERGE` / `BLOCK_MERGE`) before any change can merge.
 
 - **Repo:** https://github.com/AdminNull0/latchkeep
-- **Demo video:** https://youtu.be/IwgW56BOHJA
+- **Demo video:** https://youtu.be/PIb6Hc03oAk
 - **SonarQube Cloud:** https://sonarcloud.io/dashboard?id=AdminNull0_latchkeep (`status: OK`, `1/1/1`, `ALLOW_MERGE`)
 - **6-hour unattended log:** [`runs/night-shift.log`](runs/night-shift.log) (18 cycles, 54/54 Tirion calls `exit=0 ok=true`)
 - **Latest morning report:** [`reports/morning-2026-12-20.md`](reports/morning-2026-12-20.md)
