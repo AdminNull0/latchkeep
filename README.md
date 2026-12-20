@@ -45,7 +45,12 @@ powershell -File .\run-docker.ps1 npm run night:long
 
 - `@future-agi/omega-sdk` / omega-core (crew + optional morning LLM)
 - Tirion CLI (`openai_compatible` → Null AI Gateway)
-- SonarQube Cloud on public GitHub
+- SonarQube Cloud on public GitHub Actions CI (`main` quality gate)
+
+## AI tools used besides Tirion
+
+- **Null AI Gateway** (OpenAI-compatible router over free-tier inference providers, backing Tirion's `--prompt` calls and optional Omega morning report drafting)
+- **Coding agents** (Antigravity / Cursor / Grok) for scaffolding, test execution, and documentation review
 
 ## License
 
