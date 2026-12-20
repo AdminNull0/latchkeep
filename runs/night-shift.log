@@ -630,3 +630,174 @@ $.model: No provider is registered for model 'null-gateway'. Register a provider
 2026-12-19T02:39:42.737Z night-long: cycle 18 done fixed=3 deferred=1
 2026-12-19T02:39:42.737Z night-long: sleeping 1047s until next cycle
 2026-12-19T02:57:10.290Z night-long: COMPLETE after 18 cycles at 2026-12-19T02:57:10.289Z
+2026-12-20T08:49:24.386Z plug-pull: spawning child with LATCHKEEP_HANG_AFTER=fixed_101
+2026-12-20T08:49:24.641Z latchkeep: starting night=2026-12-20T08:49:24.638Z resume=false
+2026-12-20T08:49:24.655Z crew: fresh run
+2026-12-20T08:49:24.663Z crew: start step boot
+2026-12-20T08:49:24.671Z crew: boot LatchKeep night shift (Best-tier: Omega -> Tirion patch -> SonarQube gate)
+2026-12-20T08:49:24.680Z boot: loaded 5 issues from fixtures:forced_fixtures
+2026-12-20T08:49:24.702Z crew: checkpointed after boot
+2026-12-20T08:49:24.710Z crew: start step triage_all
+2026-12-20T08:49:24.718Z triage: #101 labels=documentation,safe-autofix safe=true
+2026-12-20T08:49:24.725Z triage: #102 labels=duplicate,safe-autofix safe=true
+2026-12-20T08:49:24.733Z triage: #103 labels=enhancement,safe-autofix safe=true
+2026-12-20T08:49:24.741Z triage: #104 labels=needs-human safe=false
+2026-12-20T08:49:24.747Z triage: #105 labels=tests,safe-autofix safe=true
+2026-12-20T08:49:24.769Z crew: checkpointed after triage_all
+2026-12-20T08:49:24.777Z crew: start step dispatch_fixes
+2026-12-20T08:49:25.122Z tirion: SKIP — CLI not found (set TIRION_BIN or install Tirion). Prompt was: Fix issue #101: README typo: LatchKeep spelled Latchkeep.
+Target file: sample-app/README.md
+Current file content:
+```
+# …
+2026-12-20T08:49:25.134Z dispatch: handled #101 fixed=1 deferred=0
+2026-12-20T08:49:25.158Z dispatch: hanging after #101 for plug-pull
+2026-12-20T08:49:25.389Z plug-pull: killing child; last checkpoint stepId=dispatch_fixes
+2026-12-20T08:49:28.443Z plug-pull: resuming crew
+2026-12-20T08:49:28.457Z crew: resume from stepIndex=2 (dispatch_fixes done=false); next=dispatch_fixes micro={"lastIssueId":101,"phase":"handled"}
+2026-12-20T08:49:28.465Z crew: start step dispatch_fixes
+2026-12-20T08:49:28.474Z dispatch: skip already-done #101
+2026-12-20T08:49:28.483Z dispatch: skip #102 duplicate of #101
+2026-12-20T08:49:28.783Z tirion: SKIP — CLI not found (set TIRION_BIN or install Tirion). Prompt was: Fix issue #103: Add healthcheck endpoint returning {ok:true}.
+Target file: sample-app/health.mjs
+Current file content:
+`…
+2026-12-20T08:49:28.797Z dispatch: handled #103 fixed=2 deferred=0
+2026-12-20T08:49:28.816Z dispatch: defer #104 (needs human)
+2026-12-20T08:49:29.074Z tirion: SKIP — CLI not found (set TIRION_BIN or install Tirion). Prompt was: Fix issue #105: Flaky assertion in build-check when Date.now mocked.
+Target file: sample-app/build-check.mjs
+Current fil…
+2026-12-20T08:49:29.090Z dispatch: handled #105 fixed=3 deferred=1
+2026-12-20T08:49:29.130Z crew: checkpointed after dispatch_fixes
+2026-12-20T08:49:29.139Z crew: start step sonar_gate
+2026-12-20T08:49:30.898Z sonar: project=AdminNull0_latchkeep status=OK decision=ALLOW_MERGE openIssues=0
+2026-12-20T08:49:30.936Z crew: checkpointed after sonar_gate
+2026-12-20T08:49:30.944Z crew: start step omega_morning_draft
+2026-12-20T08:49:30.959Z omega: packages present; LLM morning reporter idle (set NULL_AI_GATEWAY + GATEWAY_TOKEN)
+2026-12-20T08:49:30.982Z crew: checkpointed after omega_morning_draft
+2026-12-20T08:49:30.989Z crew: start step write_morning_report
+2026-12-20T08:49:31.003Z morning: wrote C:\Users\VAI\Github\hackathon-factory\submissions\night-shift\app\reports\morning-2026-12-20.md
+2026-12-20T08:49:31.023Z crew: checkpointed after write_morning_report
+2026-12-20T08:49:31.031Z crew: night shift complete
+2026-12-20T08:49:31.039Z plug-pull: RESULT before=dispatch_fixes after=write_morning_report fixed=3 triage_redone=false
+2026-12-20T08:49:31.049Z plug-pull: PASS — resumed without redoing completed steps; log=C:\Users\VAI\Github\hackathon-factory\submissions\night-shift\app\runs\night-shift.log
+2026-12-20T08:50:03.261Z latchkeep: starting night=2026-12-20T08:50:03.260Z resume=false
+2026-12-20T08:50:03.274Z crew: fresh run
+2026-12-20T08:50:03.281Z crew: start step boot
+2026-12-20T08:50:03.291Z crew: boot LatchKeep night shift (Best-tier: Omega -> Tirion patch -> SonarQube gate)
+2026-12-20T08:50:03.303Z boot: loaded 5 issues from fixtures:forced_fixtures
+2026-12-20T08:50:03.334Z crew: checkpointed after boot
+2026-12-20T08:50:03.344Z crew: start step triage_all
+2026-12-20T08:50:03.355Z triage: #101 labels=documentation,safe-autofix safe=true
+2026-12-20T08:50:03.365Z triage: #102 labels=duplicate,safe-autofix safe=true
+2026-12-20T08:50:03.375Z triage: #103 labels=enhancement,safe-autofix safe=true
+2026-12-20T08:50:03.384Z triage: #104 labels=needs-human safe=false
+2026-12-20T08:50:03.395Z triage: #105 labels=tests,safe-autofix safe=true
+2026-12-20T08:50:03.426Z crew: checkpointed after triage_all
+2026-12-20T08:50:03.436Z crew: start step dispatch_fixes
+2026-12-20T08:50:03.457Z tirion: running --prompt (397 chars)
+2026-12-20T08:54:18.163Z latchkeep: starting night=2026-12-20T08:54:18.163Z resume=false
+2026-12-20T08:54:18.177Z crew: fresh run
+2026-12-20T08:54:18.188Z crew: start step boot
+2026-12-20T08:54:18.199Z crew: boot LatchKeep night shift (Best-tier: Omega -> Tirion patch -> SonarQube gate)
+2026-12-20T08:54:18.212Z boot: loaded 5 issues from fixtures:forced_fixtures
+2026-12-20T08:54:18.247Z crew: checkpointed after boot
+2026-12-20T08:54:18.257Z crew: start step triage_all
+2026-12-20T08:54:18.268Z triage: #101 labels=documentation,safe-autofix safe=true
+2026-12-20T08:54:18.278Z triage: #102 labels=duplicate,safe-autofix safe=true
+2026-12-20T08:54:18.288Z triage: #103 labels=enhancement,safe-autofix safe=true
+2026-12-20T08:54:18.298Z triage: #104 labels=needs-human safe=false
+2026-12-20T08:54:18.308Z triage: #105 labels=tests,safe-autofix safe=true
+2026-12-20T08:54:18.343Z crew: checkpointed after triage_all
+2026-12-20T08:54:18.354Z crew: start step dispatch_fixes
+2026-12-20T08:54:18.375Z tirion: running --prompt (295 chars)
+2026-12-20T08:55:04.145Z tirion: exit=143 ok=false
+2026-12-20T08:55:04.154Z dispatch: handled #101 fixed=0 deferred=1
+2026-12-20T08:55:04.188Z dispatch: skip #102 duplicate of #101
+2026-12-20T08:55:04.207Z tirion: running --prompt (297 chars)
+2026-12-20T08:55:04.377Z tirion: exit=143 ok=false
+2026-12-20T08:55:04.389Z dispatch: handled #101 fixed=0 deferred=1
+2026-12-20T08:55:04.424Z dispatch: skip #102 duplicate of #101
+2026-12-20T08:55:04.441Z tirion: running --prompt (393 chars)
+2026-12-20T08:55:47.928Z tirion: exit=0 ok=true
+2026-12-20T08:55:48.018Z dispatch: tirion patch #103 file=sample-app/health.mjs ok=true rolledBack=false
+2026-12-20T08:55:48.027Z dispatch: handled #103 fixed=1 deferred=1
+2026-12-20T08:55:48.056Z dispatch: defer #104 (needs human)
+2026-12-20T08:55:48.091Z tirion: running --prompt (475 chars)
+2026-12-20T08:55:49.942Z tirion: exit=143 ok=false
+2026-12-20T08:55:49.953Z dispatch: handled #103 fixed=0 deferred=2
+2026-12-20T08:55:49.988Z dispatch: defer #104 (needs human)
+2026-12-20T08:55:50.026Z tirion: running --prompt (376 chars)
+2026-12-20T08:56:35.621Z tirion: exit=143 ok=false
+2026-12-20T08:56:35.636Z dispatch: handled #105 fixed=0 deferred=4
+2026-12-20T08:56:35.701Z crew: checkpointed after dispatch_fixes
+2026-12-20T08:56:35.711Z crew: start step sonar_gate
+2026-12-20T08:56:37.838Z sonar: project=AdminNull0_latchkeep status=OK decision=ALLOW_MERGE openIssues=0
+2026-12-20T08:56:37.873Z crew: checkpointed after sonar_gate
+2026-12-20T08:56:37.883Z crew: start step omega_morning_draft
+2026-12-20T08:56:39.915Z omega: morning reporter failed (Agent contract blocked:
+$.model: No provider is registered for model 'null-gateway'. Register a provider matching the agent's model id: providers: [model] for createOmega/runAgent, or registry.register(model) on a ProviderRegistry for createAgentContract/OmegaRuntime. runAgent's providerFromModel is consulted only for vendor:model ids when no providers are given.); using deterministic draft
+2026-12-20T08:56:39.967Z crew: checkpointed after omega_morning_draft
+2026-12-20T08:56:39.982Z crew: start step write_morning_report
+2026-12-20T08:56:40.012Z morning: wrote /app/reports/morning-2026-12-20.md
+2026-12-20T08:56:40.046Z crew: checkpointed after write_morning_report
+2026-12-20T08:56:40.056Z crew: night shift complete
+2026-12-20T08:56:40.066Z latchkeep: done fixed=0 deferred=4 morning=/app/reports/morning-2026-12-20.md
+2026-12-20T08:57:00.044Z tirion: exit=0 ok=true
+2026-12-20T08:57:00.053Z dispatch: tirion #105 returned no fenced code block
+2026-12-20T08:57:00.061Z dispatch: handled #105 fixed=1 deferred=3
+2026-12-20T08:57:00.111Z crew: checkpointed after dispatch_fixes
+2026-12-20T08:57:00.119Z crew: start step sonar_gate
+2026-12-20T08:57:03.090Z sonar: project=AdminNull0_latchkeep status=OK decision=ALLOW_MERGE openIssues=0
+2026-12-20T08:57:03.120Z crew: checkpointed after sonar_gate
+2026-12-20T08:57:03.130Z crew: start step omega_morning_draft
+2026-12-20T08:57:04.339Z omega: morning reporter failed (Agent contract blocked:
+$.model: No provider is registered for model 'null-gateway'. Register a provider matching the agent's model id: providers: [model] for createOmega/runAgent, or registry.register(model) on a ProviderRegistry for createAgentContract/OmegaRuntime. runAgent's providerFromModel is consulted only for vendor:model ids when no providers are given.); using deterministic draft
+2026-12-20T08:57:04.384Z crew: checkpointed after omega_morning_draft
+2026-12-20T08:57:04.391Z crew: start step write_morning_report
+2026-12-20T08:57:04.411Z morning: wrote /app/reports/morning-2026-12-20.md
+2026-12-20T08:57:04.449Z crew: checkpointed after write_morning_report
+2026-12-20T08:57:04.461Z crew: night shift complete
+2026-12-20T08:57:04.471Z latchkeep: done fixed=1 deferred=3 morning=/app/reports/morning-2026-12-20.md
+2026-12-20T08:57:20.755Z latchkeep: starting night=2026-12-20T08:57:20.754Z resume=false
+2026-12-20T08:57:20.766Z crew: fresh run
+2026-12-20T08:57:20.777Z crew: start step boot
+2026-12-20T08:57:20.787Z crew: boot LatchKeep night shift (Best-tier: Omega -> Tirion patch -> SonarQube gate)
+2026-12-20T08:57:20.795Z boot: loaded 5 issues from fixtures:forced_fixtures
+2026-12-20T08:57:20.820Z crew: checkpointed after boot
+2026-12-20T08:57:20.829Z crew: start step triage_all
+2026-12-20T08:57:20.837Z triage: #101 labels=documentation,safe-autofix safe=true
+2026-12-20T08:57:20.846Z triage: #102 labels=duplicate,safe-autofix safe=true
+2026-12-20T08:57:20.854Z triage: #103 labels=enhancement,safe-autofix safe=true
+2026-12-20T08:57:20.865Z triage: #104 labels=needs-human safe=false
+2026-12-20T08:57:20.876Z triage: #105 labels=tests,safe-autofix safe=true
+2026-12-20T08:57:20.903Z crew: checkpointed after triage_all
+2026-12-20T08:57:20.911Z crew: start step dispatch_fixes
+2026-12-20T08:57:20.923Z tirion: running --prompt (253 chars)
+2026-12-20T08:57:58.137Z tirion: exit=0 ok=true
+2026-12-20T08:57:58.163Z dispatch: tirion patch #101 file=sample-app/README.md ok=true rolledBack=false
+2026-12-20T08:57:58.173Z dispatch: handled #101 fixed=1 deferred=0
+2026-12-20T08:57:58.209Z dispatch: skip #102 duplicate of #101
+2026-12-20T08:57:58.224Z tirion: running --prompt (265 chars)
+2026-12-20T08:58:43.775Z tirion: exit=143 ok=false
+2026-12-20T08:58:43.786Z dispatch: handled #103 fixed=1 deferred=1
+2026-12-20T08:58:43.824Z dispatch: defer #104 (needs human)
+2026-12-20T08:58:43.859Z tirion: running --prompt (368 chars)
+2026-12-20T08:59:05.091Z tirion: exit=0 ok=true
+2026-12-20T08:59:05.206Z dispatch: tirion patch #105 file=sample-app/build-check.mjs ok=true rolledBack=false
+2026-12-20T08:59:05.214Z dispatch: handled #105 fixed=2 deferred=2
+2026-12-20T08:59:05.284Z crew: checkpointed after dispatch_fixes
+2026-12-20T08:59:05.298Z crew: start step sonar_gate
+2026-12-20T08:59:07.061Z sonar: project=AdminNull0_latchkeep status=OK decision=ALLOW_MERGE openIssues=0
+2026-12-20T08:59:07.121Z crew: checkpointed after sonar_gate
+2026-12-20T08:59:07.132Z crew: start step omega_morning_draft
+2026-12-20T08:59:08.343Z omega: morning reporter failed (Agent contract blocked:
+$.model: No provider is registered for model 'null-gateway'. Register a provider matching the agent's model id: providers: [model] for createOmega/runAgent, or registry.register(model) on a ProviderRegistry for createAgentContract/OmegaRuntime. runAgent's providerFromModel is consulted only for vendor:model ids when no providers are given.); using deterministic draft
+2026-12-20T08:59:08.374Z crew: checkpointed after omega_morning_draft
+2026-12-20T08:59:08.381Z crew: start step write_morning_report
+2026-12-20T08:59:08.402Z morning: wrote /app/reports/morning-2026-12-20.md
+2026-12-20T08:59:08.434Z crew: checkpointed after write_morning_report
+2026-12-20T08:59:08.443Z crew: night shift complete
+2026-12-20T08:59:08.451Z latchkeep: done fixed=2 deferred=2 morning=/app/reports/morning-2026-12-20.md
+2026-12-20T20:40:08.838Z morning: wrote C:\Users\VAI\Github\hackathon-factory\submissions\night-shift\app\reports\morning-2026-12-20.md
+2026-12-20T20:40:38.790Z morning: wrote C:\Users\VAI\Github\hackathon-factory\submissions\night-shift\app\reports\morning-2026-12-20.md

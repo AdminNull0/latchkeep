@@ -11,6 +11,7 @@
     "night": "node src/index.mjs",
     "night:long": "node src/night-long.mjs --hours 6 --interval-min 20",
     "plug-pull": "node src/plug-pull.mjs",
+    "test": "node --test test/*.test.mjs",
     "sample:build": "node sample-app/build-check.mjs"
   },
   "dependencies": {

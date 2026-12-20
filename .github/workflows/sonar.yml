@@ -17,7 +17,7 @@ jobs:
       - name: Generate LCOV coverage
         run: |
           mkdir -p coverage
-          node --test --experimental-test-coverage --test-reporter=lcov --test-reporter-destination=coverage/lcov.info test/bridge.test.mjs
+          node --test --experimental-test-coverage --test-reporter=lcov --test-reporter-destination=coverage/lcov.info test/*.test.mjs
       - name: SonarQube Scan
         uses: SonarSource/sonarqube-scan-action@v5
         env:
